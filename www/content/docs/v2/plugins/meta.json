@@ -1,0 +1,6 @@
+{
+	"title": "Plugins",
+	"icon": "Plug",
+	"defaultOpen": true,
+	"pages": ["third-party"]
+}
